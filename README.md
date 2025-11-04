@@ -1,70 +1,56 @@
-# Getting Started with Create React App
+# 🌸 Pokédex Interactiva — Laboratorio N°12  
+## AJAX y Servicios Web | Desarrollo de Aplicaciones Empresariales  
+> Alumna: **Mayela** | Noviembre 2025
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-## Available Scripts
+Una **aplicación web interactiva** desarrollada en **React** que consume la **PokéAPI** mediante **AJAX** (usando Axios).  
+Cuenta con **búsqueda en tiempo real**, **filtros avanzados**, **ordenamiento alfabético** y una **interfaz visual suave con colores pasteles** — ¡hecha con cariño y dedicación! 💕
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Objetivo del laboratorio
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Este proyecto cumple con todos los requisitos del **Laboratorio N°12** de la asignatura *Desarrollo de Aplicaciones Empresariales*:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+✅ Utiliza **AJAX y servicios web** (mediante la API pública [PokéAPI](https://pokeapi.co))  
+✅ Muestra **más de 150 resultados** (Pokémon de la 1.ª a la 5.ª generación)  
+✅ Incluye **formulario de búsqueda en tiempo real**  
+✅ Los resultados se **ordenan alfabéticamente**  
+✅ Permite **filtros avanzados**: por nombre, tipo, peso mínimo/máximo  
+✅ Diseño **visualmente atractivo** con **colores pasteles**, **navbar**, **tarjetas suaves** y **modal interactivo**
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 💡 Características principales
 
-### `npm run build`
+| Funcionalidad                  | Descripción |
+|-------------------------------|-------------|
+| **Búsqueda en tiempo real**   | Al escribir en el campo de búsqueda, los resultados se actualizan automáticamente |
+| **Filtros dinámicos**         | Puedes filtrar por **tipo**, **peso mínimo** y **peso máximo** |
+| **Ordenamiento alfabético**   | Opción de ordenar de A-Z o Z-A |
+| **Modal detallado**           | Al hacer clic en un Pokémon, se abre una ventana con: estadísticas (HP, ataque, defensa...), habilidades, altura, peso y tipos |
+| **Diseño responsivo**         | Se ve bien en móviles, tablets y escritorio |
+| **Estética pastel**           | Fondo degradado **naranja → color piel → amarillo** + tarjetas en **celeste bebé** + navbar suave |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tecnologías utilizadas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **React**: Framework principal para la interfaz
+- **Axios**: Biblioteca para peticiones AJAX a la PokéAPI
+- **Bootstrap**: Componentes base y sistema de grillas
+- **CSS personalizado**: Estilos únicos para navbar, tarjetas, modal y degradados
+- **PokéAPI**: Servicio web público que proporciona datos de Pokémon
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🚀 Cómo ejecutar el proyecto localmente
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Clona el repositorio**
+   ```bash
+   git clone https://github.com/tu-usuario/pokedex-ajax-lab.git
+   cd pokedex-ajax-lab
