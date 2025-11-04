@@ -13,7 +13,7 @@ const PokeSearch = () => {
   const [loading, setLoading] = useState(true);
   const [selectedPokemon, setSelectedPokemon] = useState(null); // Para el modal
 
-  // Cargar 151 Pokémon (los originales)
+  
   useEffect(() => {
     const fetchPokemons = async () => {
       try {
@@ -33,11 +33,10 @@ const PokeSearch = () => {
     fetchPokemons();
   }, []);
 
-  // Aplicar todos los filtros y ordenar
   useEffect(() => {
     let results = [...allPokemons];
 
-    // Filtrar por búsqueda
+   
     if (searchTerm) {
       const term = searchTerm.toLowerCase();
       results = results.filter(
@@ -48,24 +47,23 @@ const PokeSearch = () => {
       );
     }
 
-    // Filtrar por peso mínimo
+    
     if (minWeight) {
       results = results.filter(p => p.weight >= minWeight * 10);
     }
 
-    // Filtrar por peso máximo
+   
     if (maxWeight) {
       results = results.filter(p => p.weight <= maxWeight * 10);
     }
 
-    // Filtrar por tipo
     if (typeFilter) {
       results = results.filter(p =>
         p.types.some(t => t.type.name === typeFilter)
       );
     }
 
-    // Ordenar alfabéticamente
+    
     results.sort((a, b) => {
       if (sortOrder === 'asc') {
         return a.name.localeCompare(b.name);
@@ -77,15 +75,14 @@ const PokeSearch = () => {
     setFilteredPokemons(results);
   }, [searchTerm, minWeight, maxWeight, typeFilter, sortOrder, allPokemons]);
 
-  // Obtener tipos únicos para el dropdown
+ 
   const uniqueTypes = [...new Set(allPokemons.flatMap(p => p.types.map(t => t.type.name)))];
 
-  // Función para abrir el modal
   const openModal = (pokemon) => {
     setSelectedPokemon(pokemon);
   };
 
-  // Función para cerrar el modal
+ 
   const closeModal = () => {
     setSelectedPokemon(null);
   };
